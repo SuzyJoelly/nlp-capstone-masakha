@@ -1,0 +1,7 @@
+,avg macro-F1,avg accuracy,worst language (macro-F1)
+majority,0.0888,0.3037,hau 0.039
+word_tfidf,0.8459,0.8781,som 0.637
+char_tfidf,0.8481,0.8782,som 0.707
+word+char_tfidf,0.8503,0.8809,som 0.676
+char_tfidf_per_language,0.8438,0.8798,som 0.668
+char_tfidf_headline_only,0.7799,0.8176,som 0.659

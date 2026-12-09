@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+gradio>=4.0
+matplotlib>=3.7
+seaborn>=0.12
+jupyter
+# only for notebooks/03_embeddings_colab.ipynb (run on Colab with a GPU)
+# sentence-transformers>=2.6
