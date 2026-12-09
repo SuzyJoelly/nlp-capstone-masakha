@@ -1,5 +1,5 @@
 # African News Classifier 🌍
-
+[Try the live Gradio demo on Hugging Face](https://huggingface.co/spaces/joellykaky/african-news-classifier)
 NLP capstone project, topic 6. The project classifies news articles written in **16 languages spoken in
 Africa** into 7 topics. A web app lets anyone paste an article and get its topic, the words behind the
 decision and similar articles.
@@ -174,8 +174,8 @@ jupyter notebook notebooks/
 
 | Member | Contribution |
 |---|---|
-| *Name 1* | *e.g. data exploration, preprocessing* |
-| *Name 2* | *e.g. models and evaluation, error analysis* |
+| *KAKY SUZY Joelly* | *Set up the public GitHub repository, deployed the Gradio app on Hugging Face, and tested the live demo* |
+| *Louis Xharles Nguetta* | *Explored the MasakhaNEWS dataset, compared model performance across languages, and reviewed classification errors* |
 | *Name 3* | *e.g. Gradio app, presentation* |
 
 AI assistants were used during the project, as allowed by the course rules. Every member can explain and
